@@ -15,7 +15,7 @@ Una ONG requiere una plataforma integral para:
 ## Documentacion del Proyecto
 
 ### 1. Historias de Usuario
-Contiene 20 historias de usuario completas que describen todas las funcionalidades del sistema:
+
 - HU_001: Registro de Voluntarios
 - HU_002: Asignacion de Actividades
 - HU_003: Notificaciones de Nuevas Actividades
