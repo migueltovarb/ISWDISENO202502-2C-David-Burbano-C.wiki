@@ -44,7 +44,7 @@ El repositorio documenta 23 historias de usuario que abarcan todo el flujo opera
 
 Cada historia incluye descripcion, criterios de aceptacion y referencia a su mockup modernizado en `docs/mockups_modern/`. Los flujos detallados se documentan en los diagramas de contexto y en el user story mapping.
 
-### 2. [Escenarios de Calidad](../ESCENARIOS_DE_CALIDAD.md)
+### 2. [Escenarios de Calidad](https://github.com/migueltovarb/ISWDISENO202502-2C-David-Burbano-C/wiki/Escenarios-de-Calidad)
 
 Actualmente se han formalizado 10 escenarios de calidad (ESCENARIO_001 al ESCENARIO_010) que cubren riesgos de seguridad, rendimiento, usabilidad y continuidad operativa. Cada escenario detalla fuente, estimulo, artefacto, ambiente, respuesta y las metricas esperadas.
 
