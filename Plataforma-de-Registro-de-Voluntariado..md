@@ -5,16 +5,18 @@
 Una ONG requiere una plataforma integral para:
 - Registrar voluntarios
 - Asignar actividades de voluntariado
-- Hacer seguimiento a la participación
+- Hacer seguimiento a la participacion
 - Enviar notificaciones de nuevas actividades
 - Guardar historial de voluntariado
-- Generar certificados de participación
+- Generar certificados de participacion
 
 ---
 
 ## Documentacion del Proyecto
 
-### 1. Historias de Usuario
+### 1. Historias de Usuario (`docs/HISTORIAS_DE_USUARIO.md`)
+
+El repositorio documenta 23 historias de usuario que abarcan todo el flujo operativo de la ONG:
 
 - HU_001: Registro de Voluntarios
 - HU_002: Asignacion de Actividades
@@ -31,57 +33,32 @@ Una ONG requiere una plataforma integral para:
 - HU_013: Gestion de Roles y Permisos
 - HU_014: Busqueda y Filtros Avanzados
 - HU_015: Comunicacion Entre Voluntarios
-- HU_016: Evaluacion de Desempeño
+- HU_016: Evaluacion de Desempeno
 - HU_017: Recordatorios y Alertas
 - HU_018: Integracion con Calendario
 - HU_019: Reporte de Impacto Social
 - HU_020: Respaldo y Recuperacion de Datos
+- HU_021: Cancelacion y Modificacion de Participacion
+- HU_022: Subida de Evidencias de Participacion
+- HU_023: Confirmacion Digital de Asistencia
 
-Cada historia incluye criterios de aceptacion, flujos principales y flujos alternativos.
+Cada historia incluye descripcion, criterios de aceptacion y referencia a su mockup modernizado en `docs/mockups_modern/`. Los flujos detallados se documentan en los diagramas de contexto y en el user story mapping.
 
-### 2. [Escenarios de Calidad](./docs/ESCENARIOS_DE_CALIDAD.md)
-Contiene 25 escenarios de calidad que definen riesgos de seguridad, rendimiento y disponibilidad:
+### 2. [Escenarios de Calidad](../ESCENARIOS_DE_CALIDAD.md)
 
-**Seguridad (EC001-EC023):**
-- EC001: Entrada Invalida a la Base de Datos
-- EC003: Acceso No Autorizado a Informacion Personal
-- EC005: Integridad de Certificados
-- EC013: Inyeccion SQL
-- EC014: Ataque de Fuerza Bruta
-- EC015: Vulnerabilidades en Dependencias
-- EC018: Ataques de Phishing
-- EC020: Seguridad de Sesiones
-- EC023: Control de Acceso por Rol
+Actualmente se han formalizado 10 escenarios de calidad (ESCENARIO_001 al ESCENARIO_010) que cubren riesgos de seguridad, rendimiento, usabilidad y continuidad operativa. Cada escenario detalla fuente, estimulo, artefacto, ambiente, respuesta y las metricas esperadas.
 
-**Disponibilidad y Rendimiento:**
-- EC004: Disponibilidad del Sistema
-- EC008: Rendimiento de Reportes
-- EC016: Escalabilidad y Rendimiento
-- EC024: Actualizaciones del Sistema
+- **Seguridad y confidencialidad:** autenticacion segura, gestion de datos personales, defensa ante ataques.
+- **Disponibilidad y resiliencia:** rendimiento bajo carga, recuperacion de desastres, monitoreo y alertas.
+- **Integridad y compatibilidad:** integridad de datos, compatibilidad multi-dispositivo, escalabilidad y experiencia de uso.
 
-**Integridad y Confiabilidad:**
-- EC002: Perdida de Datos de Voluntarios
-- EC006: Validacion de Datos de Entrada
-- EC009: Consistencia de Datos
-- EC010: Recuperacion Ante Desastres
-- EC022: Sincronizacion de Datos
-- EC025: Control de Cambios
-
-**Operaciones y Cumplimiento:**
-- EC007: Notificaciones Fiables
-- EC011: Auditoria y Trazabilidad
-- EC012: Compatibilidad con Dispositivos
-- EC017: Privacidad y Cumplimiento Normativo
-- EC019: Monitoreo y Deteccion de Anomalias
-- EC021: Manejo de Errores y Excepciones
-
-Cada escenario incluye fuente, estimulo, artefacto, ambiente, respuesta y medidas de respuesta.
+Cuando se incorporen nuevos escenarios (EC011-EC025), se actualizaran las categorias y referencias en este README.
 
 ---
 
 ## Informacion de la Documentacion
 
-**Version:** 1.0  
-**Fecha de Creacion:** 25 de Octubre de 2025  
-**Confidencialidad:** Publica  
-
+- **Version:** 1.0  
+- **Ultima actualizacion:** 6 de noviembre de 2025  
+- **Confidencialidad:** Publica  
+- **Contacto:** Equipo de Arquitectura ONG (canal interno)  
